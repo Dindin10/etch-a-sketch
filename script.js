@@ -13,8 +13,12 @@ for (let i = 0; i < grid; i++) {
     for (let j = 0; j < grid; j++) {
         let col = document.createElement("div");
         col.classList = "square";
+        col.addEventListener("mousemove", (e) => {
+            e.target.style.backgroundColor = generateRandomColor();
+        })
         row.appendChild(col);
     }
     container.appendChild(row);
 }
+
 
