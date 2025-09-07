@@ -1,0 +1,24 @@
+body {
+    margin: 0px;
+}
+
+.container {
+    margin: 20px;
+    width: auto;
+    max-height: 1200px;
+    border: solid 2px red;
+    display: flex;
+    flex-direction: column;
+}
+
+.row {
+    flex-shrink: 1;
+    display: flex;
+}
+
+.square {
+    min-width: 30px;
+    min-height: 30px;
+    flex: 1;
+    border: solid 1px black;
+}
