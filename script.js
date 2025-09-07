@@ -1,3 +1,8 @@
+
+function generateRandomColor() {
+    return `hsl(${Math.floor(Math.random() * 360)}, 70%, 50%)`;
+}
+
 let container = document.querySelector(".container");
 
 let grid = 16;
@@ -12,3 +17,4 @@ for (let i = 0; i < grid; i++) {
     }
     container.appendChild(row);
 }
+
